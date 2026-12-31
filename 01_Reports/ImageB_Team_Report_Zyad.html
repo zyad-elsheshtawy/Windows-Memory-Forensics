@@ -573,6 +573,7 @@
     transform: translateY(-7px) scale(1.1) rotate(-2deg);
   }
 
+  .player-id { position:absolute; top:8px; left:10px; background:#1F2A44; color:#F5C445; font-family:Consolas,monospace; font-size:10.5px; font-weight:800; padding:2px 7px; border-radius:999px; border:1.2px solid #F5C445; letter-spacing:0.3px; z-index:4; }
   .player-name {
     font-family: var(--font-round);
     font-size: 15.2px;
@@ -2532,12 +2533,12 @@ const VOICE_SCRIPTS = {
 const SPEAKER_ICON_SVG = `<svg class="spk-ico" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg><span class="eq-bars"><span></span><span></span><span></span></span>`;
 
 const PLAYERS = [
-  { key: 'kareem',   name: 'Kareem Allam',       role: 'GOALKEEPER',       col: '#F5C445', txt: '#1F2A44', glow: 'rgba(245,196,69,0.55)', target: 3,  delay: '0s',    rot: '-1.5deg' },
-  { key: 'zyad',     name: 'Zyad El-Sheshtawy',  role: 'CAPTAIN',          col: '#2274DD', txt: '#ffffff', glow: 'rgba(34,116,221,0.52)', target: 32,    delay: '-0.8s', rot: '1.2deg' },
-  { key: 'ahmed',    name: 'Ahmed Niazy',        role: 'STRIKER',          col: '#E63946', txt: '#ffffff', glow: 'rgba(230,57,70,0.50)',  target: 5,   delay: '-1.6s', rot: '-1.2deg' },
-  { key: 'mostafa',  name: 'Mostafa Shaaban',    role: 'PLAYMAKER',        col: '#F57C00', txt: '#ffffff', glow: 'rgba(245,124,0,0.50)',  target: 15, delay: '-2.4s', rot: '1.5deg' },
-  { key: 'abdullah', name: 'Abdallah Elbedawee', role: 'THE WALL',         col: '#1B9A55', txt: '#ffffff', glow: 'rgba(27,154,85,0.50)',  target: 21,delay: '-3.2s', rot: '-1.4deg' },
-  { key: 'eslam',    name: 'Eslam Ayman',        role: 'MIDFIELD MAESTRO', col: '#7B45D8', txt: '#ffffff', glow: 'rgba(123,69,216,0.52)', target: 42,   delay: '-4.0s', rot: '1.3deg' },
+  { key: 'kareem',   name: 'Kareem Mohamed Allam', id: '412300068',       role: 'GOALKEEPER',       col: '#F5C445', txt: '#1F2A44', glow: 'rgba(245,196,69,0.55)', target: 3,  delay: '0s',    rot: '-1.5deg' },
+  { key: 'zyad',     name: 'Zyad Mohamed Elsheshtawy', id: '412300041',  role: 'CAPTAIN',          col: '#2274DD', txt: '#ffffff', glow: 'rgba(34,116,221,0.52)', target: 32,    delay: '-0.8s', rot: '1.2deg' },
+  { key: 'ahmed',    name: 'Ahmed Niazy', id: '412300164',        role: 'STRIKER',          col: '#E63946', txt: '#ffffff', glow: 'rgba(230,57,70,0.50)',  target: 5,   delay: '-1.6s', rot: '-1.2deg' },
+  { key: 'mostafa',  name: 'Mostafa Shaaban Hassan', id: '412300401',    role: 'PLAYMAKER',        col: '#F57C00', txt: '#ffffff', glow: 'rgba(245,124,0,0.50)',  target: 15, delay: '-2.4s', rot: '1.5deg' },
+  { key: 'abdullah', name: 'Abdallah Mohammed Elbedawee', id: '412300055', role: 'THE WALL',         col: '#1B9A55', txt: '#ffffff', glow: 'rgba(27,154,85,0.50)',  target: 21,delay: '-3.2s', rot: '-1.4deg' },
+  { key: 'eslam',    name: 'Eslam Ayman Kamal', id: '412300170',        role: 'MIDFIELD MAESTRO', col: '#7B45D8', txt: '#ffffff', glow: 'rgba(123,69,216,0.52)', target: 42,   delay: '-4.0s', rot: '1.3deg' },
 ];
 
 const SQUAD_LEFT = [
@@ -2699,6 +2700,7 @@ function initPresentation() {
       <button class="voice-btn" id="voiceBtn_${p.key}" style="--v-col:${p.col}; --v-txt:${p.txt};" title="Hear ${p.name}'s voice intro">
         ${SPEAKER_ICON_SVG}
       </button>
+      <div class="player-id">${p.id || ""}</div>
       <div class="char-wrap"><img class="char-img" src="${ASSETS[p.key]}" alt="${p.name}"/></div>
       <div class="player-name">${p.name}</div>
       <div class="role-pill" style="background:${p.col}; color:${p.txt};">${p.role}</div>

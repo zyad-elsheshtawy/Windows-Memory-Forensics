@@ -177,14 +177,14 @@ flowchart TD
 
 <br/>
 
-| Member | Role | Owned Sections | Jump Slide |
-| :--- | :--- | :--- | :---: |
-| **Zyad El-Sheshtawy** | Captain / Lead Examiner | `Q8` (`Export-Csv` Non-Execution + Unsaved Notepad Memory) | Slide `33 / 72` |
-| **Kareem Allam** | Goalkeeper | `Q1` (SHA-256 & OS Build), `Q3` (`CASE_ID` Envar), `Q6` (`C:\ops_b` Handle) | Slides `4, 13, 29` |
-| **Ahmed Niazy** | Striker | `Q2` (Processes, Elevation & Paint Canvas), `Q7` (Notepad DLLs) | Slides `6, 31` |
-| **Mostafa Shaaban** | Playmaker | `Q4` (9 `cmd.exe` Commands & Clipboard), `Part 3` (Story & Verdict) | Slides `16, 58` |
-| **Abdallah Elbedawee** | The Wall | `Q5` (`filescan`, `dumpfiles`, `MFTScan` & `ResidentData`) | Slide `22 / 72` |
-| **Eslam Ayman** | Midfield Maestro | `Part 2` (15-Row UTC Timeline, PST Offset & `-10h` Clock Sync) | Slide `43 / 72` |
+| Member | Student ID | Role | Owned Sections | Jump Slide |
+| :--- | :---: | :--- | :--- | :---: |
+| **Zyad Mohamed Elsheshtawy** | `412300041` | Captain / Lead Examiner | `Q8` (`Export-Csv` Non-Execution + Unsaved Notepad Memory) | Slide `33 / 72` |
+| **Kareem Mohamed Allam** | `412300068` | Goalkeeper | `Q1` (SHA-256 & OS Build), `Q3` (`CASE_ID` Envar), `Q6` (`C:\ops_b` Handle) | Slides `4, 13, 29` |
+| **Ahmed Niazy** | `412300164` | Striker | `Q2` (Processes, Elevation & Paint Canvas), `Q7` (Notepad DLLs) | Slides `6, 31` |
+| **Mostafa Shaaban Hassan** | `412300401` | Playmaker | `Q4` (9 `cmd.exe` Commands & Clipboard), `Part 3` (Story & Verdict) | Slides `16, 58` |
+| **Abdallah Mohammed Mohammed Elbedawee** | `412300055` | The Wall | `Q5` (`filescan`, `dumpfiles`, `MFTScan` & `ResidentData`) | Slide `22 / 72` |
+| **Eslam Ayman Kamal** | `412300170` | Midfield Maestro | `Part 2` (15-Row UTC Timeline, PST Offset & `-10h` Clock Sync) | Slide `43 / 72` |
 
 ---
 
