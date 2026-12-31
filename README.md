@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Custom Local Animated Cyber-Forensics Hero Banner (100% GitHub-hosted, zero external outages) -->
-<a href="https://zyad-elsheshtawy.github.io/Windows-Memory-Forensics/">
+<a href="https://zyad-elsheshtawy.github.io/Windows-Memory-Forensics/01_Reports/ImageB_Team_Report_Zyad.html">
   <img src="assets/hero-banner.svg" width="100%" alt="Windows 10 Memory Forensics — Image B Hero Banner"/>
 </a>
 
@@ -9,7 +9,7 @@
 
 <!-- Custom Local Neon CTA Buttons -->
 <p>
-  <a href="https://zyad-elsheshtawy.github.io/Windows-Memory-Forensics/">
+  <a href="https://zyad-elsheshtawy.github.io/Windows-Memory-Forensics/01_Reports/ImageB_Team_Report_Zyad.html">
     <img src="assets/btn-live-deck.svg" height="52" alt="Launch Live 72-Slide Presentation"/>
   </a>
   &nbsp;&nbsp;
@@ -209,14 +209,12 @@ All **8 scripts** use portable relative paths (`Path(__file__).resolve().parent.
 
 ```text
 Windows-Memory-Forensics/
-├── index.html                                                # Instant GitHub Pages redirect → 72-slide deck
 ├── README.md                                                 # Visual cyber-forensics documentation
 ├── assets/                                                   # Local animated SVG hero, KPI cards, timeline & CTA buttons
 ├── 01_Reports/
 │   ├── ImageB_Team_Report_Zyad.html                          # 72-slide interactive HTML deck (audio, avatars, 3D tilt)
 │   ├── ImageB_Team_Report_Zyad.pdf                           # 72-page matching landscape PDF deck
-│   ├── Deep_Investigation_About_commandline(Not_Excuted).pdf # 8-page 11-layer Export-Csv deep-dive report
-│   └── study_notes.docx                                      # Arabic study & discussion notes
+│   └── Deep_Investigation_About_commandline(Not_Excuted).pdf # 8-page 11-layer Export-Csv deep-dive report
 ├── 02_Screenshots/
 │   ├── Main_Report_Figs_01-23/                               # 23 cropped & red-boxed live cmd.exe captures
 │   └── ExportCsv_DeepDive_Figs_01-07/                        # 7 annotated + 7 raw captures for Export-Csv deep-dive
