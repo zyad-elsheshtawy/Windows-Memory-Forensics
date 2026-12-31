@@ -1,5 +1,6 @@
 # Digital Forensics Investigation — Image B (`imageB.elf`)
 
+- **Live Interactive Presentation (72 Slides):** https://zyad-elsheshtawy.github.io/Windows-Memory-Forensics-ImageB/
 - **Examiner / Team Lead:** Zyad Mohamed Elsheshtawy
 - **Evidence Image (Read-Only):** `05_Evidence_And_Tools\imageB.elf` (`3,498,973,628` bytes)
 - **Verified SHA-256:** `5da145c5ddb9d264d73c20136fcfa0713518fe84f333f8fd6a61c3e45dff57fc`
