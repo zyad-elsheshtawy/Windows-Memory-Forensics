@@ -1,0 +1,111 @@
+Volatility 3 Framework 2.28.0
+
+PID	Process	ConsoleInfo	Property	Address	Data
+
+1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION	0x7ff71d694b90	-
+* 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ScreenX	0x7ff71d694bb0	120
+* 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ScreenY	0x7ff71d694bb2	9001
+* 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.CommandHistorySize	0x7ff71d694c20	50
+* 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryBufferCount	0x7ff71d694a38	1
+* 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryBufferMax	0x7ff71d694c24	4
+* 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.Title	0x7ff71d695228	Command Prompt
+* 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.OriginalTitle	0x7ff71d695268	Command Prompt
+* 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ProcessCount	0x7ff71d6950f0	1
+* 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ConsoleProcessList	0x7ff71d6950e8	-
+** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ConsoleProcessList.ConsoleProcess_0	0x17855e358b0	-
+** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ConsoleProcessList.ConsoleProcess_0_ProcessId	0x17855e358cc	2872
+** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ConsoleProcessList.ConsoleProcess_0_ProcessHandle	0x17855e358e0	0x108
+* 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ExeAliasList	0x7ff71d69512c	-
+* 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList	0x7ff71d694a30	-
+** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0	0x1785812cfc0	-
+** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_Application	0x1785812cff0	cmd.exe
+** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_ProcessHandle	0x17855e358e0	0x108
+** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_CommandCount	N/A	9
+** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_LastDisplayed	0x1785812d01c	8
+*** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_Command_0	0x17855e534a0	cd \
+*** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_Command_1	0x17855e534c0	mkdir ops_b
+*** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_Command_2	0x17855e534e0	cd ops_b
+*** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_Command_3	0x17855e53500	dir
+*** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_Command_4	0x17855e53520	echo Hassan: send the payroll file to personal mail. Ref: REF-B-6290 > notes_b.txt
+*** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_Command_5	0x17855e53540	type notes_b.txt
+*** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_Command_6	0x17855e53560	start mspaint
+*** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_Command_7	0x17855e53580	copy payroll_b.xlsx payroll_b_old.xlsx
+*** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_Command_8	0x17855e535a0	echo done
+* 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.CurrentScreenBuffer	0x7ff71d695100	-
+** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ScreenBuffer_0	0x17855e5aac0	-
+** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ScreenBuffer_0.ScreenX	N/A	120
+** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ScreenBuffer_0.ScreenY	N/A	9001
+** 1020	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ScreenBuffer_0.Dump	N/A	Microsoft Windows [Version 10.0.19044.1288]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Farah>cd \
+
+C:\>mkdir ops_b
+
+C:\>cd ops_b
+
+C:\ops_b>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 78D8-E2B8
+
+ Directory of C:\ops_b
+
+12/16/2026  07:21 PM    <DIR>          .
+12/16/2026  07:21 PM    <DIR>          ..
+               0 File(s)              0 bytes
+               2 Dir(s)  26,066,558,976 bytes free
+
+C:\ops_b>echo Hassan: send the payroll file to personal mail. Ref: REF-B-6290 > notes_b.txt
+
+C:\ops_b>type notes_b.txt
+Hassan: send the payroll file to personal mail. Ref: REF-B-6290
+
+C:\ops_b>start mspaint
+
+C:\ops_b>copy payroll_b.xlsx payroll_b_old.xlsx
+The system cannot find the file specified.
+
+C:\ops_b>echo done
+done
+
+C:\ops_b>
+3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION	0x7ff71d694b90	-
+* 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ScreenX	0x7ff71d694bb0	120
+* 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ScreenY	0x7ff71d694bb2	3000
+* 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.CommandHistorySize	0x7ff71d694c20	50
+* 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryBufferCount	0x7ff71d694a38	1
+* 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryBufferMax	0x7ff71d694c24	4
+* 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.Title	0x7ff71d695228	Administrator: Windows PowerShell
+* 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.OriginalTitle	0x7ff71d695268	Windows PowerShell
+* 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ProcessCount	0x7ff71d6950f0	1
+* 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ConsoleProcessList	0x7ff71d6950e8	-
+** 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ConsoleProcessList.ConsoleProcess_0	0x25c44066560	-
+** 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ConsoleProcessList.ConsoleProcess_0_ProcessId	0x25c4406657c	1376
+** 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ConsoleProcessList.ConsoleProcess_0_ProcessHandle	0x25c44066590	0xfc
+* 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ExeAliasList	0x7ff71d69512c	-
+* 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList	0x7ff71d694a30	-
+** 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0	0x25c45ef2fb0	-
+** 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_Application	0x25c45ef2fe0	powershell.exe
+** 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_ProcessHandle	0x25c44066590	0xfc
+** 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_CommandCount	N/A	-
+** 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.HistoryList.CommandHistory_0_LastDisplayed	0x25c45ef300c	-1
+* 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.CurrentScreenBuffer	0x7ff71d695100	-
+** 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ScreenBuffer_0	0x25c44078950	-
+** 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ScreenBuffer_0.ScreenX	N/A	120
+** 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ScreenBuffer_0.ScreenY	N/A	3000
+** 3640	conhost.exe	0x7ff71d694b90	_CONSOLE_INFORMATION.ScreenBuffer_0.Dump	N/A	Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Try the new cross-platform PowerShell https://aka.ms/pscore6
+
+PS C:\Windows\system32> $env:CASE_ID = "CASE-B-2084"
+PS C:\Windows\system32> New-Item -ItemType Directory -Path C:\ops_b -Force | Out-Null
+PS C:\Windows\system32> Start-Process notepad.exe
+PS C:\Windows\system32> $p = Start-Process cmd.exe -PassThru
+PS C:\Windows\system32> $p.Id
+2840
+PS C:\Windows\system32> Start-Sleep -Seconds 5
+PS C:\Windows\system32> Stop-Process -Id $p.Id
+PS C:\Windows\system32> Start-Sleep -Seconds 3
+PS C:\Windows\system32> Get-CimInstance Win32_Process | Select-Object Name,ProcessId,ParentProcessId,CommandLine | Expor
+t-Csv C:\ops_b\procs_b.csv -NoTypeInformation

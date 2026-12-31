@@ -1,0 +1,15 @@
+# Exclude raw memory image, process dumps (>500 MB), and archives (exceed GitHub 100 MB limit)
+*.elf
+*.dmp
+*.zip
+
+# Exclude third-party Volatility 3 git repo & local HTML backups
+05_Evidence_And_Tools/volatility3/
+05_Evidence_And_Tools/backups/
+
+# OS / Python temporary files
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+~$*.docx

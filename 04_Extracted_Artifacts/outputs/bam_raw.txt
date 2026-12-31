@@ -1,0 +1,128 @@
+Volatility 3 Framework 2.28.0
+
+Last Write Time	Hive Offset	Type	Key	Name	Data	Volatile
+
+-	0xda0af465c000	Key	[NONAME]\ControlSet001\Services\bam\State\UserSettings	-	-	-
+2026-04-20 22:33:41.000000 UTC	0xda0af4673000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings	S-1-5-18	N/A	False
+* 2026-04-20 22:33:41.000000 UTC	0xda0af4673000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-18	Version	1	False
+* 2026-04-20 22:33:41.000000 UTC	0xda0af4673000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-18	SequenceNumber	1	False
+2026-04-20 22:33:41.000000 UTC	0xda0af4673000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings	S-1-5-21-2958588272-192055642-3818115648-1000	N/A	False
+* 2026-04-20 22:33:41.000000 UTC	0xda0af4673000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1000	Version	1	False
+* 2026-04-20 22:33:41.000000 UTC	0xda0af4673000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1000	SequenceNumber	3	False
+* 2026-04-20 22:33:41.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1000	Microsoft.Windows.CloudExperienceHost_cw5n1h2txyewy	
+40 dc db 40 45 c5 dc 01 00 00 00 00 00 00 00 00 @..@E...........
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-04-20 22:33:41.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1000	Microsoft.Windows.OOBENetworkConnectionFlow_cw5n1h2txyewy	
+ec a8 b8 1c 45 c5 dc 01 00 00 00 00 00 00 00 00 ....E...........
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-04-20 22:33:41.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1000	MicrosoftWindows.Client.CBS_cw5n1h2txyewy	
+f6 8a c7 40 45 c5 dc 01 00 00 00 00 00 00 00 00 ...@E...........
+01 00 00 00 02 00 00 00                         ........        	False
+2026-12-17 03:25:35.000000 UTC	0xda0af4673000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings	S-1-5-21-2958588272-192055642-3818115648-1001	N/A	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	Version	1	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	SequenceNumber	12	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy	
+a2 2b db 97 d5 8d dd 01 00 00 00 00 00 00 00 00 .+..............
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	Microsoft.Windows.Search_cw5n1h2txyewy	
+25 82 0c f8 d5 8d dd 01 00 00 00 00 00 00 00 00 %...............
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	Microsoft.Windows.ShellExperienceHost_cw5n1h2txyewy	
+ab 41 fe 1c d6 8d dd 01 00 00 00 00 00 00 00 00 .A..............
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	MicrosoftWindows.Client.CBS_cw5n1h2txyewy	
+74 23 37 9d d5 8d dd 01 00 00 00 00 00 00 00 00 t#7.............
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe	
+78 bf 01 a2 d5 8d dd 01 00 00 00 00 00 00 00 00 x...............
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	Microsoft.WindowsStore_8wekyb3d8bbwe	
+2b 60 66 46 d6 8d dd 01 00 00 00 00 00 00 00 00 +`fF............
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	Microsoft.XboxGamingOverlay_8wekyb3d8bbwe	
+13 e3 28 58 e0 80 dd 01 00 00 00 00 00 00 00 00 ..(X............
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	Microsoft.Windows.CloudExperienceHost_cw5n1h2txyewy	
+56 64 8f 66 df 80 dd 01 00 00 00 00 00 00 00 00 Vd.f............
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	microsoft.windowscommunicationsapps_8wekyb3d8bbwe	
+39 5d 28 03 d6 8d dd 01 00 00 00 00 00 00 00 00 9](.............
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	Microsoft.Windows.Apprep.ChxApp_cw5n1h2txyewy	
+0e b1 19 9c 16 d1 dc 01 00 00 00 00 00 00 00 00 ................
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	Microsoft.Windows.SecHealthUI_cw5n1h2txyewy	
+09 81 63 c6 16 d1 dc 01 00 00 00 00 00 00 00 00 ..c.............
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	\Device\HarddiskVolume2\Windows\explorer.exe	
+df 25 fd 98 d5 8d dd 01 00 00 00 00 00 00 00 00 .%..............
+00 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	\Device\HarddiskVolume2\Windows\System32\cmd.exe	
+2e 97 c2 47 d6 8d dd 01 00 00 00 00 00 00 00 00 ...G............
+00 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	\Device\HarddiskVolume2\Program Files (x86)\Microsoft\Edge\Application\msedge.exe	
+80 78 80 e8 d5 8d dd 01 00 00 00 00 00 00 00 00 .x..............
+00 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	\Device\HarddiskVolume2\Windows\System32\WindowsPowerShell\v1.0\powershell.exe	
+dc ed d8 3e d6 8d dd 01 00 00 00 00 00 00 00 00 ...>............
+00 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	\Device\HarddiskVolume2\Windows\System32\notepad.exe	
+1c 95 9a 44 d6 8d dd 01 00 00 00 00 00 00 00 00 ...D............
+00 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	Microsoft.WindowsCalculator_8wekyb3d8bbwe	
+e4 cc a0 60 e0 80 dd 01 00 00 00 00 00 00 00 00 ...`............
+01 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	\Device\HarddiskVolume2\Windows\System32\mspaint.exe	
+a6 31 4a fd d5 8d dd 01 00 00 00 00 00 00 00 00 .1J.............
+00 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	\Device\HarddiskVolume2\Windows\System32\Taskmgr.exe	
+e5 1d e0 ce 21 8e dd 01 00 00 00 00 00 00 00 00 ....!...........
+00 00 00 00 02 00 00 00                         ........        	False
+* 2026-12-17 03:25:35.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-21-2958588272-192055642-3818115648-1001	\Device\HarddiskVolume2\Program Files\Oracle\VirtualBox Guest Additions\Tools\VBoxDrvInst.exe	
+28 8a e2 ed d0 8d dd 01 00 00 00 00 00 00 00 00 (...............
+00 00 00 00 02 00 00 00                         ........        	False
+2026-12-17 03:20:42.000000 UTC	0xda0af4673000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings	S-1-5-90-0-1	N/A	False
+* 2026-12-17 03:20:42.000000 UTC	0xda0af4673000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-90-0-1	Version	1	False
+* 2026-12-17 03:20:42.000000 UTC	0xda0af4673000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-90-0-1	SequenceNumber	5	False
+* 2026-12-17 03:20:42.000000 UTC	0xda0af4673000	REG_BINARY	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-90-0-1	\Device\HarddiskVolume2\Windows\System32\dwm.exe	
+df 25 fd 98 d5 8d dd 01 00 00 00 00 00 00 00 00 .%..............
+00 00 00 00 02 00 00 00                         ........        	False
+2026-04-20 22:33:41.000000 UTC	0xda0af4673000	Key	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings	S-1-5-90-0-2	N/A	False
+* 2026-04-20 22:33:41.000000 UTC	0xda0af4673000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-90-0-2	Version	1	False
+* 2026-04-20 22:33:41.000000 UTC	0xda0af4673000	REG_DWORD	\REGISTRY\MACHINE\SYSTEM\ControlSet001\Services\bam\State\UserSettings\S-1-5-90-0-2	SequenceNumber	8	False
+-	0xda0af4698000	Key	\REGISTRY\MACHINE\HARDWARE\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0af7065000	Key	\SystemRoot\System32\Config\SAM\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0af705a000	Key	\SystemRoot\System32\Config\DEFAULT\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0af7063000	Key	\SystemRoot\System32\Config\SECURITY\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0af7061000	Key	\SystemRoot\System32\Config\SOFTWARE\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0af7a92000	Key	\Device\HarddiskVolume1\Boot\BCD\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0af7f64000	Key	\??\C:\Windows\ServiceProfiles\NetworkService\NTUSER.DAT\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0af8153000	Key	\??\C:\Windows\ServiceProfiles\LocalService\NTUSER.DAT\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0af814e000	Key	\SystemRoot\System32\Config\BBI\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0af9348000	Key	\REGISTRY\A\{411a893c-4b18-c3c1-2fe3-e6d426971039}\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0af9f9d000	Key	\??\C:\Users\Farah\ntuser.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0af9f10000	Key	\??\C:\Users\Farah\AppData\Local\Microsoft\Windows\UsrClass.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afa7cb000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.Windows.Search_1.14.2.19041_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afa88e000	Key	\??\C:\Users\Farah\AppData\Local\Packages\Microsoft.Windows.Search_cw5n1h2txyewy\Settings\settings.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afaa36000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.Windows.StartMenuExperienceHost_10.0.19041.1023_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afa982000	Key	\??\C:\Users\Farah\AppData\Local\Packages\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\Settings\settings.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afaa64000	Key	\??\C:\Windows\ServiceProfiles\NetworkService\AppData\Local\Microsoft\Windows\DeliveryOptimization\State\dosvcState.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afb0d5000	Key	\??\C:\Users\Farah\AppData\Local\Packages\Microsoft.WindowsStore_8wekyb3d8bbwe\Settings\settings.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afb15e000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\MicrosoftWindows.Client.CBS_120.2212.3920.0_x64__cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afb188000	Key	\??\C:\Users\Farah\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\Settings\settings.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afc159000	Key	\??\C:\ProgramData\Packages\Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe\S-1-5-21-2958588272-192055642-3818115648-1001\SystemAppData\Helium\Cache\af33bbbf831c6abc.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afc15b000	Key	\??\C:\ProgramData\Packages\Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe\S-1-5-21-2958588272-192055642-3818115648-1001\SystemAppData\Helium\Cache\af33bbbf831c6abc_COM15.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afc15d000	Key	\??\C:\ProgramData\Packages\Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe\S-1-5-21-2958588272-192055642-3818115648-1001\SystemAppData\Helium\Cache\af33bbbf831c6abc.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afbd6e000	Key	\??\C:\Users\Farah\AppData\Local\Packages\Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe\Settings\settings.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afc691000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.MicrosoftOfficeHub_19.2611.52011.0_x64__8wekyb3d8bbwe\ActivationStore.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afc34a000	Key	\??\C:\ProgramData\Packages\Microsoft.WindowsStore_8wekyb3d8bbwe\S-1-5-21-2958588272-192055642-3818115648-1001\SystemAppData\Helium\Cache\ee25e8690b189fa3.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afc6dc000	Key	\??\C:\ProgramData\Packages\Microsoft.WindowsStore_8wekyb3d8bbwe\S-1-5-21-2958588272-192055642-3818115648-1001\SystemAppData\Helium\Cache\ee25e8690b189fa3_COM15.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afb303000	Key	\??\C:\ProgramData\Packages\Microsoft.WindowsStore_8wekyb3d8bbwe\S-1-5-21-2958588272-192055642-3818115648-1001\SystemAppData\Helium\Cache\ee25e8690b189fa3.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0af4bec000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.YourPhone_1.25072.79.0_x64__8wekyb3d8bbwe\ActivationStore.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afe0c3000	Key	\??\C:\Users\Farah\AppData\Local\Packages\Microsoft.YourPhone_8wekyb3d8bbwe\Settings\settings.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afe0ba000	Key	\??\C:\ProgramData\Packages\Microsoft.YourPhone_8wekyb3d8bbwe\S-1-5-21-2958588272-192055642-3818115648-1001\SystemAppData\Helium\Cache\38f166a260f97289.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afe185000	Key	\??\C:\ProgramData\Packages\Microsoft.YourPhone_8wekyb3d8bbwe\S-1-5-21-2958588272-192055642-3818115648-1001\SystemAppData\Helium\Cache\38f166a260f97289_COM15.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afe187000	Key	\??\C:\ProgramData\Packages\Microsoft.YourPhone_8wekyb3d8bbwe\S-1-5-21-2958588272-192055642-3818115648-1001\SystemAppData\Helium\Cache\38f166a260f97289.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0afe0bd000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.WindowsAppRuntime.1.7_7000.785.2325.0_x64__8wekyb3d8bbwe\ActivationStore.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0aff508000	Key	\??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.Windows.ShellExperienceHost_10.0.19041.1023_neutral_neutral_cw5n1h2txyewy\ActivationStore.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
+-	0xda0aff547000	Key	\??\C:\Users\Farah\AppData\Local\Packages\Microsoft.Windows.ShellExperienceHost_cw5n1h2txyewy\Settings\settings.dat\ControlSet001\Services\bam\State\UserSettings	-	-	-
