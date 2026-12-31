@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B19"/>
+      <stop offset="50%" stop-color="#0E1D3F"/>
+      <stop offset="100%" stop-color="#172E63"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD447"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5C445"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A1124"/>
+      <stop offset="100%" stop-color="#050914"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="cardClip"><rect x="2" y="2" width="1196" height="336" rx="20"/></clipPath>
+    <style>
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      .blink { animation: blink 1s steps(1) infinite; }
+      .scan  { animation: scan 5.5s linear infinite; }
+      .float { animation: float 4s ease-in-out infinite; }
+      .ring  { animation: ring 3.2s ease-out infinite; transform-origin: 96px 170px; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+      @keyframes scan  { 0% { transform: translateX(-220px); } 100% { transform: translateX(1320px); } }
+      @keyframes float { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes ring  { 0% { transform: scale(0.85); opacity: 0.7; } 100% { transform: scale(1.45); opacity: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base background + cyber grid -->
+    <rect width="1200" height="340" fill="url(#bgGrad)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+
+    <!-- Ambient glowing orbs -->
+    <circle cx="130" cy="70" r="140" fill="#2563EB" opacity="0.16"/>
+    <circle cx="1060" cy="280" r="170" fill="#7B45D8" opacity="0.15"/>
+    <circle cx="620" cy="-20" r="160" fill="#F5C445" opacity="0.08"/>
+
+    <!-- Animated radar scanline -->
+    <rect class="scan" x="0" y="0" width="180" height="340" fill="url(#scanGrad)"/>
+
+    <!-- Top & bottom neon accent lines -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#borderGlow)"/>
+    <rect x="0" y="336" width="1200" height="4" fill="url(#borderGlow)"/>
+
+    <!-- Left Forensic Shield + RAM Chip Emblem -->
+    <circle class="ring" cx="96" cy="170" r="54" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+    <g class="float">
+      <circle cx="96" cy="170" r="52" fill="#0B1633" stroke="#F5C445" stroke-width="2.5" filter="url(#glow)"/>
+      <path d="M96 132 L126 145 L126 174 C126 194 112 206 96 213 C80 206 66 194 66 174 L66 145 Z" fill="#162A54" stroke="#38BDF8" stroke-width="2.2"/>
+      <!-- RAM chip icon inside shield -->
+      <rect x="81" y="156" width="30" height="28" rx="4" fill="#090E1D" stroke="#F5C445" stroke-width="2"/>
+      <rect x="88" y="163" width="16" height="14" rx="2" fill="#38BDF8" opacity="0.85"/>
+      <line x1="87" y1="150" x2="87" y2="156" stroke="#F5C445" stroke-width="2"/>
+      <line x1="96" y1="150" x2="96" y2="156" stroke="#F5C445" stroke-width="2"/>
+      <line x1="105" y1="150" x2="105" y2="156" stroke="#F5C445" stroke-width="2"/>
+      <line x1="87" y1="184" x2="87" y2="190" stroke="#F5C445" stroke-width="2"/>
+      <line x1="96" y1="184" x2="96" y2="190" stroke="#F5C445" stroke-width="2"/>
+      <line x1="105" y1="184" x2="105" y2="190" stroke="#F5C445" stroke-width="2"/>
+    </g>
+
+    <!-- Live Status Pill -->
+    <rect x="176" y="42" width="470" height="30" rx="15" fill="#0B1633" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <circle class="pulse" cx="196" cy="57" r="5" fill="#22C55E"/>
+    <text x="210" y="62" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#93C5FD" letter-spacing="0.8">CASE-B-2084  •  SHA-256 VERIFIED  •  VOLATILITY 3 v2.28</text>
+
+    <!-- Main Hero Title (2-line punchy layout — strictly left of x=715) -->
+    <text x="176" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="35" font-weight="900" fill="url(#titleGrad)" letter-spacing="0.6">WINDOWS 10 MEMORY</text>
+    <text x="176" y="158" font-family="'Segoe UI', Arial, sans-serif" font-size="33" font-weight="900" fill="#FFFFFF" letter-spacing="0.6">FORENSICS  <tspan fill="#38BDF8">— IMAGE B</tspan></text>
+    <text x="176" y="186" font-family="'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="600" fill="#CBD5E1">Volatility 3  •  11-Layer Export-Csv Proof  •  72-Slide Interactive Deck</text>
+
+    <!-- Tech Pills -->
+    <g font-family="Consolas, monospace" font-size="12" font-weight="700">
+      <rect x="176" y="202" width="146" height="27" rx="6" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1"/>
+      <text x="249" y="220" text-anchor="middle" fill="#EFF6FF">Win10 x64 19041</text>
+
+      <rect x="332" y="202" width="150" height="27" rx="6" fill="#581C87" stroke="#C084FC" stroke-width="1"/>
+      <text x="407" y="220" text-anchor="middle" fill="#FAF5FF">3.5 GB RAM Image</text>
+
+      <rect x="492" y="202" width="168" height="27" rx="6" fill="#7F1D1D" stroke="#F87171" stroke-width="1"/>
+      <text x="576" y="220" text-anchor="middle" fill="#FEF2F2">Export-Csv: NOT RUN</text>
+    </g>
+
+    <!-- Examiner / Hash Footer Line inside Hero -->
+    <text x="176" y="262" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">EXAMINER : Zyad El-Sheshtawy  |  HOST: DESKTOP-64NDEB7  |  Farah</text>
+    <text x="176" y="284" font-family="Consolas, monospace" font-size="11.2" fill="#64748B">SHA-256  : 5da145c5ddb9d264d73c20136fcfa0713518fe84f333f8fd6a61c3e45dff57fc</text>
+    <text x="176" y="308" font-family="Consolas, monospace" font-size="12" fill="#F5C445">SNAPSHOT : 2026-12-17 03:27:28 UTC  •  READ-ONLY EVIDENCE VERIFIED</text>
+
+    <!-- Right-Side Live Mini Forensic Terminal Card -->
+    <rect x="748" y="36" width="420" height="268" rx="12" fill="url(#termBg)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+    <!-- Terminal title bar -->
+    <rect x="748" y="36" width="420" height="32" rx="12" fill="#111C38"/>
+    <rect x="748" y="56" width="420" height="12" fill="#111C38"/>
+    <circle cx="770" cy="52" r="5.5" fill="#EF4444"/>
+    <circle cx="788" cy="52" r="5.5" fill="#F5C445"/>
+    <circle cx="806" cy="52" r="5.5" fill="#22C55E"/>
+    <text x="826" y="56" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">vol3-dfir-console — imageB.elf</text>
+
+    <!-- Terminal lines -->
+    <g font-family="Consolas, 'Courier New', monospace" font-size="12.5">
+      <text x="766" y="92"  fill="#38BDF8">D:\forensics&gt; <tspan fill="#E2E8F0">verify_conhost_cursor.py</tspan></text>
+      <text x="766" y="114" fill="#94A3B8">ScreenBuffer_0 : <tspan fill="#F8FAFC">0x25c44078950 (120x3000)</tspan></text>
+      <text x="766" y="136" fill="#94A3B8">Cursor VA      : <tspan fill="#F5C445">0x25c440acbf0 (+0x30)</tspan></text>
+      <text x="766" y="158" fill="#94A3B8">Position       : <tspan fill="#22C55E" font-weight="700">X=45, Y=15 [Visible=1]</tspan></text>
+      <text x="766" y="180" fill="#94A3B8">Clipboard Tail : <tspan fill="#F87171" font-weight="700">6e 00 00 00 (NO CR/LF)</tspan></text>
+      <text x="766" y="202" fill="#94A3B8">CimCmdlets/mi  : <tspan fill="#F87171" font-weight="700">0 loaded in PID 1376</tspan></text>
+      <text x="766" y="224" fill="#94A3B8">USN Journal    : <tspan fill="#7DD3FC">8 writes • 0 procs_b</tspan></text>
+      <text x="766" y="246" fill="#94A3B8">Notepad Heap   : <tspan fill="#F5C445">Vault key : Blue_Harbor_9026</tspan></text>
+      <line x1="766" y1="260" x2="1150" y2="260" stroke="#1E293B" stroke-width="1"/>
+      <text x="766" y="284" fill="#22C55E" font-weight="700">STATUS: VERIFIED (11/11 PROOFS)</text>
+      <rect class="blink" x="1032" y="271" width="9" height="15" fill="#F5C445"/>
+    </g>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="337" rx="20" fill="none" stroke="url(#borderGlow)" stroke-opacity="0.5" stroke-width="1.5"/>
+</svg>

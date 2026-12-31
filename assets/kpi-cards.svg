@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F1C3A"/>
+      <stop offset="100%" stop-color="#091024"/>
+    </linearGradient>
+    <style>
+      .p { animation: p 2.2s ease-in-out infinite; }
+      @keyframes p { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <!-- Card 1: 72 Slides -->
+  <g transform="translate(0, 6)">
+    <rect width="285" height="126" rx="14" fill="url(#cbg)" stroke="#F5C445" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect width="285" height="5" rx="3" fill="#F5C445"/>
+    <circle class="p" cx="258" cy="28" r="4.5" fill="#F5C445"/>
+    <text x="22" y="34" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#F5C445">INTERACTIVE PRESENTATION</text>
+    <text x="22" y="78" font-family="'Segoe UI', Arial, sans-serif" font-size="34" font-weight="900" fill="#FFFFFF">72 SLIDES</text>
+    <text x="22" y="106" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#94A3B8">Live on GitHub Pages • Audio + 3D</text>
+  </g>
+
+  <!-- Card 2: 11 Proofs -->
+  <g transform="translate(305, 6)">
+    <rect width="285" height="126" rx="14" fill="url(#cbg)" stroke="#EF4444" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect width="285" height="5" rx="3" fill="#EF4444"/>
+    <circle class="p" cx="258" cy="28" r="4.5" fill="#EF4444"/>
+    <text x="22" y="34" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#F87171">EXPORT-CSV VERDICT</text>
+    <text x="22" y="78" font-family="'Segoe UI', Arial, sans-serif" font-size="32" font-weight="900" fill="#FFFFFF">NOT EXECUTED</text>
+    <text x="22" y="106" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#94A3B8">11 Independent Seen Proofs (7 Layers)</text>
+  </g>
+
+  <!-- Card 3: Live Hardware Cursor -->
+  <g transform="translate(610, 6)">
+    <rect width="285" height="126" rx="14" fill="url(#cbg)" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect width="285" height="5" rx="3" fill="#38BDF8"/>
+    <circle class="p" cx="258" cy="28" r="4.5" fill="#38BDF8"/>
+    <text x="22" y="34" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#7DD3FC">CONHOST LIVE CURSOR</text>
+    <text x="22" y="78" font-family="Consolas, monospace" font-size="34" font-weight="900" fill="#FFFFFF">X=45, Y=15</text>
+    <text x="22" y="106" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#94A3B8">Exact match len(Row 15)=45 • No Enter</text>
+  </g>
+
+  <!-- Card 4: Unsaved Notepad Secret -->
+  <g transform="translate(915, 6)">
+    <rect width="285" height="126" rx="14" fill="url(#cbg)" stroke="#A855F7" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect width="285" height="5" rx="3" fill="#A855F7"/>
+    <circle class="p" cx="258" cy="28" r="4.5" fill="#A855F7"/>
+    <text x="22" y="34" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#D8B4FE">UNSAVED NOTEPAD HEAP</text>
+    <text x="22" y="76" font-family="Consolas, monospace" font-size="23" font-weight="900" fill="#F5C445">Blue_Harbor_9026</text>
+    <text x="22" y="106" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#94A3B8">UTF-16LE VA 0x26056b7eda0 (PID 256)</text>
+  </g>
+</svg>

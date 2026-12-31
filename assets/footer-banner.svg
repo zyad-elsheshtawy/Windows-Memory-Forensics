@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060B19"/>
+      <stop offset="50%" stop-color="#142B4C"/>
+      <stop offset="100%" stop-color="#060B19"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5C445"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="94" rx="16" fill="url(#fbg)" stroke="url(#fline)" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="3.5" rx="2" fill="url(#fline)"/>
+  <text x="600" y="45" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="800" fill="#F5C445" letter-spacing="1.2">DIGITAL FORENSICS  •  IMAGE B (CASE-B-2084)  •  VOL3 FC SQUAD</text>
+  <text x="600" y="72" text-anchor="middle" font-family="Consolas, monospace" font-size="12.5" fill="#94A3B8">Zyad El-Sheshtawy  •  Kareem Allam  •  Ahmed Niazy  •  Mostafa Shaaban  •  Abdallah Elbedawee  •  Eslam Ayman</text>
+</svg>
