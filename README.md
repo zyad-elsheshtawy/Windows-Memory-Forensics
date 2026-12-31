@@ -36,6 +36,7 @@
 
 | Investigation Parameter | Verified Finding (`Seen`) |
 | :--- | :--- |
+| **Evidence Archive (`imageB.zip`)** | [Download `imageB.zip` (1.44 GB — GitHub Releases `v1.0-evidence`)](https://github.com/zyad-elsheshtawy/Windows-Memory-Forensics/releases/download/v1.0-evidence/imageB.zip) \| Contains `imageB.elf` (SHA-256 verified) |
 | **Target OS & Build** | Windows 10 x64 Free/Retail Build `19041` (`10.0.19044.1288`, 21H2) |
 | **Host / Account / Timezone** | `DESKTOP-64NDEB7` \| Account: `Farah` \| Timezone: PST (`UTC-8`) |
 | **Memory Snapshot Time** | `2026-12-17 03:27:28 UTC` *(following `-10h` boot clock sync by `VBoxService.exe PID 1412` at `03:20:20.188 UTC`)* |
@@ -226,7 +227,7 @@ Windows-Memory-Forensics/
 ```
 
 > [!NOTE]
-> Raw binary dumps exceeding GitHub's 100 MB limit (`imageB.elf` 3.5 GB, `imageB.zip` 1.5 GB, `pid.*.dmp` ~2.4 GB) are excluded via [`.gitignore`](.gitignore) and preserved locally.
+> **Evidence Image Download:** The read-only Windows 10 x64 memory image archive (`imageB.zip`, 1.44 GB containing `imageB.elf`, 3.5 GB) is hosted on **GitHub Releases** (bypassing Git's 100 MB per-file push limit): [**Download `imageB.zip` (`v1.0-evidence`)**](https://github.com/zyad-elsheshtawy/Windows-Memory-Forensics/releases/tag/v1.0-evidence). Process dumps (`pid.*.dmp`) remain excluded via [`.gitignore`](.gitignore).
 
 <div align="center">
   <br/>
