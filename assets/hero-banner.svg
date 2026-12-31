@@ -86,7 +86,7 @@
 
     <!-- Main Hero Title (2-line punchy layout — strictly left of x=715) -->
     <text x="176" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="35" font-weight="900" fill="url(#titleGrad)" letter-spacing="0.6">WINDOWS 10 MEMORY</text>
-    <text x="176" y="158" font-family="'Segoe UI', Arial, sans-serif" font-size="33" font-weight="900" fill="#FFFFFF" letter-spacing="0.6">FORENSICS  <tspan fill="#38BDF8">— IMAGE B</tspan></text>
+    <text x="176" y="158" font-family="'Segoe UI', Arial, sans-serif" font-size="33" font-weight="900" fill="#FFFFFF" letter-spacing="0.6">FORENSICS  <tspan fill="#38BDF8">— CASE-B-2084</tspan></text>
     <text x="176" y="186" font-family="'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="600" fill="#CBD5E1">Volatility 3  •  11-Layer Export-Csv Proof  •  72-Slide Interactive Deck</text>
 
     <!-- Tech Pills -->
@@ -102,7 +102,7 @@
     </g>
 
     <!-- Examiner / Hash Footer Line inside Hero -->
-    <text x="176" y="262" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">EXAMINER : Zyad El-Sheshtawy  |  HOST: DESKTOP-64NDEB7  |  Farah</text>
+    <text x="176" y="262" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">TEAM LEAD : Zyad El-Sheshtawy (+5 Analysts) | HOST: DESKTOP-64NDEB7</text>
     <text x="176" y="284" font-family="Consolas, monospace" font-size="11.2" fill="#64748B">SHA-256  : 5da145c5ddb9d264d73c20136fcfa0713518fe84f333f8fd6a61c3e45dff57fc</text>
     <text x="176" y="308" font-family="Consolas, monospace" font-size="12" fill="#F5C445">SNAPSHOT : 2026-12-17 03:27:28 UTC  •  READ-ONLY EVIDENCE VERIFIED</text>
 

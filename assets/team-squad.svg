@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" width="1200" height="286">
+  <defs>
+    <linearGradient id="sbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D1F"/>
+      <stop offset="100%" stop-color="#0E1D3F"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#112144"/>
+      <stop offset="100%" stop-color="#0A1228"/>
+    </linearGradient>
+    <style>
+      .dot { animation: dot 2.4s ease-in-out infinite; }
+      @keyframes dot { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="284" rx="18" fill="url(#sbg)" stroke="#1E3A8A" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="Consolas, monospace" font-size="13.5" font-weight="700" fill="#F5C445" letter-spacing="1">INVESTIGATION TEAM  •  6 FORENSIC ANALYSTS  •  VOL3 FC SQUAD (72-SLIDE PRESENTATION)</text>
+
+  <!-- ROW 1 -->
+  <!-- 1: Zyad -->
+  <g transform="translate(24, 52)">
+    <rect width="372" height="98" rx="12" fill="url(#cardBg)" stroke="#2274DD" stroke-opacity="0.75" stroke-width="1.6"/>
+    <rect width="6" height="98" rx="3" fill="#2274DD"/>
+    <circle cx="44" cy="49" r="22" fill="#1D4ED8" stroke="#93C5FD" stroke-width="2"/>
+    <text x="44" y="55" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">ZE</text>
+    <circle class="dot" cx="352" cy="20" r="4.5" fill="#2274DD"/>
+    <text x="80" y="31" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">Zyad El-Sheshtawy</text>
+    <text x="80" y="51" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#60A5FA">CAPTAIN • LEAD EXAMINER</text>
+    <text x="80" y="75" font-family="'Segoe UI', Arial, sans-serif" font-size="11.8" fill="#CBD5E1">Q8: Export-Csv (11 Proofs) &amp; Notepad Heap</text>
+  </g>
+
+  <!-- 2: Kareem -->
+  <g transform="translate(414, 52)">
+    <rect width="372" height="98" rx="12" fill="url(#cardBg)" stroke="#F5C445" stroke-opacity="0.75" stroke-width="1.6"/>
+    <rect width="6" height="98" rx="3" fill="#F5C445"/>
+    <circle cx="44" cy="49" r="22" fill="#F5C445" stroke="#FEF08A" stroke-width="2"/>
+    <text x="44" y="55" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="900" fill="#0F172A">KA</text>
+    <circle class="dot" cx="352" cy="20" r="4.5" fill="#F5C445"/>
+    <text x="80" y="31" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">Kareem Allam</text>
+    <text x="80" y="51" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#F5C445">GOALKEEPER • INTEGRITY</text>
+    <text x="80" y="75" font-family="'Segoe UI', Arial, sans-serif" font-size="11.8" fill="#CBD5E1">Q1: Hash &amp; OS • Q3: CASE_ID • Q6: Handles</text>
+  </g>
+
+  <!-- 3: Ahmed -->
+  <g transform="translate(804, 52)">
+    <rect width="372" height="98" rx="12" fill="url(#cardBg)" stroke="#EF4444" stroke-opacity="0.75" stroke-width="1.6"/>
+    <rect width="6" height="98" rx="3" fill="#EF4444"/>
+    <circle cx="44" cy="49" r="22" fill="#DC2626" stroke="#FCA5A5" stroke-width="2"/>
+    <text x="44" y="55" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">AN</text>
+    <circle class="dot" cx="352" cy="20" r="4.5" fill="#EF4444"/>
+    <text x="80" y="31" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">Ahmed Niazy</text>
+    <text x="80" y="51" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#F87171">STRIKER • PROCESSES &amp; DLLS</text>
+    <text x="80" y="75" font-family="'Segoe UI', Arial, sans-serif" font-size="11.8" fill="#CBD5E1">Q2: Processes, Elevation &amp; Paint • Q7: DLLs</text>
+  </g>
+
+  <!-- ROW 2 -->
+  <!-- 4: Mostafa -->
+  <g transform="translate(24, 166)">
+    <rect width="372" height="98" rx="12" fill="url(#cardBg)" stroke="#F57C00" stroke-opacity="0.75" stroke-width="1.6"/>
+    <rect width="6" height="98" rx="3" fill="#F57C00"/>
+    <circle cx="44" cy="49" r="22" fill="#EA580C" stroke="#FDBA74" stroke-width="2"/>
+    <text x="44" y="55" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">MS</text>
+    <circle class="dot" cx="352" cy="20" r="4.5" fill="#F57C00"/>
+    <text x="80" y="31" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">Mostafa Shaaban</text>
+    <text x="80" y="51" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#FB923C">PLAYMAKER • CONSOLE &amp; VERDICT</text>
+    <text x="80" y="75" font-family="'Segoe UI', Arial, sans-serif" font-size="11.8" fill="#CBD5E1">Q4: 9 cmd Commands • Part 3: Exfil Verdict</text>
+  </g>
+
+  <!-- 5: Abdallah -->
+  <g transform="translate(414, 166)">
+    <rect width="372" height="98" rx="12" fill="url(#cardBg)" stroke="#1B9A55" stroke-opacity="0.75" stroke-width="1.6"/>
+    <rect width="6" height="98" rx="3" fill="#1B9A55"/>
+    <circle cx="44" cy="49" r="22" fill="#16A34A" stroke="#86EFAC" stroke-width="2"/>
+    <text x="44" y="55" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">AE</text>
+    <circle class="dot" cx="352" cy="20" r="4.5" fill="#1B9A55"/>
+    <text x="80" y="31" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">Abdallah Elbedawee</text>
+    <text x="80" y="51" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#4ADE80">THE WALL • NTFS RECOVERY</text>
+    <text x="80" y="75" font-family="'Segoe UI', Arial, sans-serif" font-size="11.8" fill="#CBD5E1">Q5: filescan, dumpfiles, MFTScan &amp; Resident</text>
+  </g>
+
+  <!-- 6: Eslam -->
+  <g transform="translate(804, 166)">
+    <rect width="372" height="98" rx="12" fill="url(#cardBg)" stroke="#7B45D8" stroke-opacity="0.75" stroke-width="1.6"/>
+    <rect width="6" height="98" rx="3" fill="#7B45D8"/>
+    <circle cx="44" cy="49" r="22" fill="#7C3AED" stroke="#D8B4FE" stroke-width="2"/>
+    <text x="44" y="55" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">EA</text>
+    <circle class="dot" cx="352" cy="20" r="4.5" fill="#A855F7"/>
+    <text x="80" y="31" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">Eslam Ayman</text>
+    <text x="80" y="51" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#C084FC">MIDFIELD MAESTRO • TIMELINE</text>
+    <text x="80" y="75" font-family="'Segoe UI', Arial, sans-serif" font-size="11.8" fill="#CBD5E1">Part 2: 15-Row UTC Timeline &amp; Clock Sync</text>
+  </g>
+</svg>

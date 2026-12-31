@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Custom Local Animated Cyber-Forensics Hero Banner (100% GitHub-hosted, zero external outages) -->
-<a href="https://zyad-elsheshtawy.github.io/Windows-Memory-Forensics-ImageB/">
+<a href="https://zyad-elsheshtawy.github.io/Windows-Memory-Forensics/">
   <img src="assets/hero-banner.svg" width="100%" alt="Windows 10 Memory Forensics — Image B Hero Banner"/>
 </a>
 
@@ -9,7 +9,7 @@
 
 <!-- Custom Local Neon CTA Buttons -->
 <p>
-  <a href="https://zyad-elsheshtawy.github.io/Windows-Memory-Forensics-ImageB/">
+  <a href="https://zyad-elsheshtawy.github.io/Windows-Memory-Forensics/">
     <img src="assets/btn-live-deck.svg" height="52" alt="Launch Live 72-Slide Presentation"/>
   </a>
   &nbsp;&nbsp;
@@ -171,6 +171,12 @@ flowchart TD
 
 ## 👥 Team Roster & 72-Slide Presentation Division
 
+<div align="center">
+  <img src="assets/team-squad.svg" width="100%" alt="6-Member Digital Forensics Investigation Squad"/>
+</div>
+
+<br/>
+
 | Member | Role | Owned Sections | Jump Slide |
 | :--- | :--- | :--- | :---: |
 | **Zyad El-Sheshtawy** | Captain / Lead Examiner | `Q8` (`Export-Csv` Non-Execution + Unsaved Notepad Memory) | Slide `33 / 72` |
@@ -202,7 +208,7 @@ All **8 scripts** use portable relative paths (`Path(__file__).resolve().parent.
 ## 📂 Repository Map
 
 ```text
-Windows-Memory-Forensics-ImageB/
+Windows-Memory-Forensics/
 ├── index.html                                                # Instant GitHub Pages redirect → 72-slide deck
 ├── README.md                                                 # Visual cyber-forensics documentation
 ├── assets/                                                   # Local animated SVG hero, KPI cards, timeline & CTA buttons
